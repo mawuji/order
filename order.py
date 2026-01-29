@@ -4,6 +4,12 @@ import pandas as pd
 import streamlit as st
 from openai import OpenAI
 
+streamlit
+openai>=1.0.0
+python-dotenv
+requests
+
+
 # ======== OpenAI API Setup ========
 from dotenv import load_dotenv
 load_dotenv()
@@ -339,3 +345,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
