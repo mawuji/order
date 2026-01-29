@@ -5,7 +5,7 @@ import streamlit as st
 from openai import OpenAI
 
 streamlit
-openai>=1.0.0
+
 python-dotenv
 requests
 
@@ -345,4 +345,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
